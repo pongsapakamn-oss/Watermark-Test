@@ -6,15 +6,6 @@
   --text: #f6f7ff;
   --muted: #aab4d4;
   --border: rgba(255, 255, 255, 0.12);
-  --rainbow: linear-gradient(
-    115deg,
-    #ff914d 0%,
-    #ffdf56 20%,
-    #61d790 40%,
-    #89ceff 60%,
-    #b299fa 80%,
-    #ff92bc 100%
-  );
 }
 
 * {
@@ -228,16 +219,14 @@ h1 {
   white-space: nowrap;
 }
 
-/* The card and logo stay fixed; only the gradient moves inside the logo mask. */
+/* Fixed demo artwork with one shared color for all the logo shapes. */
 .id-card__watermark {
   position: absolute;
   z-index: 1;
   inset: 0;
   width: 100%;
   height: 100%;
-  background: var(--rainbow);
-  background-size: 320% 100%;
-  animation: watermark-color-sweep 5s linear infinite;
+  background-color: #ff914d;
   mask: url("watermark-logo.png") center / 100% 100% no-repeat;
   -webkit-mask: url("watermark-logo.png") center / 100% 100% no-repeat;
   opacity: 0.24;
@@ -268,21 +257,19 @@ code {
   font-size: 0.9em;
 }
 
-@keyframes rainbow-shift {
-  from {
-    background-position: 0% 50%;
-  }
-  to {
-    background-position: 100% 50%;
-  }
+/* Fade from pink back to orange over the final two seconds. */
+@keyframes demo-pastels {
+  0%, 100% { background-color: #ff914d; }
+  16.666667% { background-color: #ffdf56; }
+  33.333333% { background-color: #61d790; }
+  50% { background-color: #89ceff; }
+  66.666667% { background-color: #b299fa; }
+  83.333333% { background-color: #ff92bc; }
 }
 
-@keyframes watermark-color-sweep {
-  from {
-    background-position: 0% 50%;
-  }
-  to {
-    background-position: 100% 50%;
+@media (prefers-reduced-motion: no-preference) {
+  .id-card:has(.id-card__demo-label) > .id-card__watermark {
+    animation: demo-pastels 12s ease-in-out infinite;
   }
 }
 
