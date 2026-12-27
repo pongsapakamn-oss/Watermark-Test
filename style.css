@@ -8,13 +8,12 @@
   --border: rgba(255, 255, 255, 0.12);
   --rainbow: linear-gradient(
     115deg,
-    #e53935 0%,
-    #f4511e 15%,
-    #ff9800 28%,
-    #ffd600 42%,
-    #43a047 62%,
-    #00a878 76%,
-    #1e88e5 100%
+    #ff914d 0%,
+    #ffdf56 20%,
+    #61d790 40%,
+    #89ceff 60%,
+    #b299fa 80%,
+    #ff92bc 100%
   );
 }
 
@@ -241,7 +240,7 @@ h1 {
   animation: watermark-color-sweep 5s linear infinite;
   mask: url("watermark-logo.png") center / 100% 100% no-repeat;
   -webkit-mask: url("watermark-logo.png") center / 100% 100% no-repeat;
-  opacity: 0.72;
+  opacity: 0.24;
   pointer-events: none;
   user-select: none;
 }
