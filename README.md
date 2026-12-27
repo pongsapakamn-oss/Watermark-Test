@@ -5,7 +5,7 @@ A standalone, GitHub-ready webpage with:
 - Your logo used as the watermark shape
 - Smooth rainbow-printing colors blending from red/orange through yellow and green to blue
 - Automatic watermark movement when the phone changes between portrait and landscape
-- Optional iPhone gyro movement after tapping the permission button
+- The ID card and logo positions stay fixed while the rainbow colors sweep inside the logo
 - Watermark attached to an ID-card container, clipped inside its boundaries, and scaled with the card
 - Uses the supplied DocPocket black watermark pattern in the same positions as the reference card
 - Responsive iPhone layout
